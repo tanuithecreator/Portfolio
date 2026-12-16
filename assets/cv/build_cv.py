@@ -136,7 +136,7 @@ def build():
     add_section_heading(doc, "EDUCATION")
     add_body(
         doc,
-        "Strathmore University, Nairobi | Bachelor of Informatics and Computer Science",
+        "Strathmore University, Nairobi | Bachelor of Science in Informatics and Computer Science",
         bold=True,
         space_after=Pt(2),
     )
@@ -192,7 +192,7 @@ def build():
 
     add_body(
         doc,
-        "Kenya National Library Service (KNLS) | Volunteer & Trainer | Jan 2024 – Mar 2024",
+        "Kenya National Library Service (KNLS) | Volunteer & Trainer | Jan 2024 – Apr 2024",
         bold=True,
         space_after=Pt(2),
     )
